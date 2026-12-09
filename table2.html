@@ -1,0 +1,115 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>HTML Table Colspan and Rowspan</title>
+
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 400px;
+            margin: 30px;
+            font-family: Arial;
+            text-align: center;
+        }
+
+        th, td {
+            border: 2px solid black;
+            padding: 12px;
+        }
+
+        th {
+            background-color: lightgray;
+        }
+
+        .dept {
+            background-color: skyblue;
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>Example of Colspan</h2>
+
+    <table>
+        <tr>
+            <th>Employee Name</th>
+            <th>Salary</th>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="dept">HR</td>
+        </tr>
+
+        <tr>
+            <td>Lathika</td>
+            <td>55000</td>
+        </tr>
+
+        <tr>
+            <td>Sandeep</td>
+            <td>32000</td>
+        </tr>
+
+        <tr>
+            <td colspan="2" class="dept">Sales</td>
+        </tr>
+
+        <tr>
+            <td>Sonia</td>
+            <td>43000</td>
+        </tr>
+
+        <tr>
+            <td>Raju</td>
+            <td>30022</td>
+        </tr>
+
+        <tr>
+            <td>Ajay</td>
+            <td>99932</td>
+        </tr>
+    </table>
+
+
+    <h2>Example of Rowspan</h2>
+
+    <table>
+        <tr>
+            <th>Department Name</th>
+            <th>Employee Name</th>
+            <th>Salary</th>
+        </tr>
+
+        <tr>
+            <td rowspan="2" class="dept">HR</td>
+            <td>Lathika</td>
+            <td>55000</td>
+        </tr>
+
+        <tr>
+            <td>Sandeep</td>
+            <td>32000</td>
+        </tr>
+
+        <tr>
+            <td rowspan="3" class="dept">Sales</td>
+            <td>Sonia</td>
+            <td>43000</td>
+        </tr>
+
+        <tr>
+            <td>Raju</td>
+            <td>30022</td>
+        </tr>
+
+        <tr>
+            <td>Ajay</td>
+            <td>99932</td>
+        </tr>
+    </table>
+
+</body>
+</html>

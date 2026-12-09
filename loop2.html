@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Maximum and Minimum</title>
+</head>
+<body>
+
+<script>
+
+function input() {
+    var max, min, p;
+    var c = 1;
+
+    alert("Enter 10 numbers");
+
+    while(c <= 10) {
+        p = parseInt(prompt(c + ", Enter number"));
+
+        if(c == 1) {
+            max = p;
+            min = p;
+        }
+        else {
+            if(p > max) {
+                max = p;
+            }
+
+            if(p < min) {
+                min = p;
+            }
+        }
+
+        c++;
+    }
+
+    document.write("Maximum number is " + max + "<br>");
+    document.write("Minimum number is " + min);
+}
+
+input();
+
+</script>
+
+</body>
+</html>
+
+

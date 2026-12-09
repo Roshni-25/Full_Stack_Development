@@ -1,0 +1,42 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Calculator</title>
+    <script src="Script/External1.js"></script>
+</head>
+<body>
+
+    <h2>Simple Calculator</h2>
+
+    <script>
+        input();
+
+        var op = prompt("Enter operation (+, -, *, /):");
+
+        switch(op) {
+
+            case '+':
+                add();
+                break;
+
+            case '-':
+                sub();
+                break;
+
+            case '*':
+                mult();
+                break;
+
+            case '/':
+                div();
+                break;
+
+            default:
+                document.write("Invalid Operation");
+        }
+
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="mohan kumar">
+    <!-- 
+        <meta http-equiv="refresh" content="5"> -->
+
+    <!-- <meta http-equiv="refresh" content="10; url=https://www.google.com/"> -->
+
+    <title>First Html Document</title>
+</head>
+
+<body>
+    Hello World
+    <br>
+    Welcome
+    <br> Water formula H <sub>2</sub>O
+    <br>(a+b)<sup>2</sup>=a<sup>2</sup>+b<sup>2</sup>+2ab
+
+    <p>
+        <b> This is paragraph.</b>
+        <i> We are leaarning html 5</i>
+        <s> Then will learn Css and Javascript</s>
+        This is a Pragraph. We are learning html 5. Then we eill learn Css And Javascript.
+        This is a Pragraph. We are learning html 5. Then we eill learn Css And Javascript.
+        This is a Pragraph. We are learning html 5. Then we eill learn Css And Javascript.
+        This is a Pragraph. We are learning html 5. Then we eill learn Css And Javascript.
+        This is a Pragraph. We are learning html 5. Then we eill learn Css And Javascript.
+    </p>
+
+    <!-- Live Time Display -->
+    <h2>Current Time:</h2>
+    <h2 id="time"></h2>
+
+    <script>
+
+        function showtime() {
+            document.getElementById("time").innerHTML =
+            new Date().toLocaleTimeString();
+        }
+
+        
+        showtime();
+
+        
+        setInterval(showtime, 5000);
+
+    </script>
+
+</body>
+</html>
