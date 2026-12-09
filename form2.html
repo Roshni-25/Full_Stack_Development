@@ -1,0 +1,141 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Registration Form</title>
+
+    <style>
+        body {
+            background-color: #d4c3f5;
+            font-family: Arial, sans-serif;
+        }
+
+        .form-box {
+            width: 400px;
+            margin: 40px auto;
+            padding: 25px;
+            background-color: white;
+            border-radius: 15px;
+            box-shadow: 0px 0px 15px rgb(208, 88, 232);
+        }
+
+        h2 {
+            text-align: center;
+            color: #cd32ef;
+        }
+
+        label {
+            display: block;
+            margin-top: 12px;
+            color: #650678;
+            font-weight: bold;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 10px;
+            margin-top: 5px;
+            border: 1px solid rgb(218, 101, 236);
+            border-radius: 8px;
+            box-sizing: border-box;
+            background-color: white;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border: 2px solid #74079b;
+        }
+
+        .buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        button {
+            width: 50%;
+            padding: 12px;
+            border: none;
+            border-radius: 8px;
+            color: white;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .submit {
+            background-color: #c338d8;
+        }
+
+        .reset {
+            background-color: #a53edc;
+        }
+
+        button:hover {
+            opacity: 0.8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="form-box">
+
+        <h2>Student Registration</h2>
+
+        <form>
+
+            <label>Enter ID:</label>
+            <input type="text" placeholder="Enter your ID" required>
+
+            <label>Enter Name:</label>
+            <input type="text" placeholder="Enter your name" required>
+
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password:</label>
+            <input type="password" placeholder="Enter password" required>
+
+            <label>Select Date:</label>
+            <input type="date" required>
+
+            <label>Select Day:</label>
+            <input type="text" placeholder="Enter day (e.g. Monday)">
+
+            <label>Entry Time:</label>
+            <input type="time" required>
+
+            <label>Date of Birth:</label>
+            <input type="date" required>
+
+            <label>Select One Hobby:</label>
+            <select name="hobby" required>
+                <option value="">-- Select One Hobby --</option>
+                <option value="Reading">Reading</option>
+                <option value="Dancing">Dancing</option>
+                <option value="Singing">Singing</option>
+                <option value="Cooking">Cooking</option>
+                <option value="Painting">Painting</option>
+                <option value="Playing">Playing</option>
+                <option value="Travelling">Travelling</option>
+                <option value="Photography">Photography</option>
+            </select>
+
+            <div class="buttons">
+
+                <button type="submit" class="submit">
+                    Submit
+                </button>
+
+                <button type="reset" class="reset">
+                    Reset
+                </button>
+
+            </div>
+
+        </form>
+
+    </div>
+
+</body>
+</html>
