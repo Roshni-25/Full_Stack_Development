@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      const book = {
+        isbn: 88787878,
+        bname: "javascript for beginners",
+        cost: 1200,
+        displayBook() {
+          alert("book is " + JSON.stringify(book));
+        },
+      };
+      document.write("<p>book isbn is " + book.isbn + "</p>");
+      document.write(
+        "<br>book in json format <br> " + JSON.stringify(book) + "<br>",
+      );
+      book.displayBook();
+    </script>
+  </body>
+</html>

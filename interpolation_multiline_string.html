@@ -14,10 +14,29 @@
         console.log("id is " + id + "\n name is " + name + "\n salary is " + salary)
         
         document.write("id is " + id + "<br> name is " + name + "<br> salary is " + salary)
-        document.write("id is " + id + "<br> name is " + name + "<br> salary is " + salary.toFixed(2))
+        document.write("<br>id is " + id + "<br> name is " + name + "<br> salary is " + salary.toFixed(2))
         document.write("<p> using interpolation with quote operator <p>")
          document.write(`<br>id is ${id}<br>name is ${name}<br> salary is ${salary.toFixed(2)}`)
-    
+
+         // multiline string support
+
+         var str = `id is ${id} <br>
+         name is ${name} <br>
+         salary is ${salary}`
+         document.write("<p>" +str)
+            var my_program= ` #include &ltstdio.h&gt<br>
+            void main(){<br>
+                int p=100;<br>
+                float rate =0.05f;<br>
+                int time = 3;<br>
+                float interest = p*rate*time;<br>
+                printf("\namount is %d" ,p);<br>
+                printf("\nrate is %d" ,rate);<br>
+                printf("\ntime is %d" ,time);<br>
+                printf("\ninterest is %d" ,interest);<br>
+
+            }`
+            document.write("<p> " + my_program)
 
     </script>
 </body>
