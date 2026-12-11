@@ -4,23 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
+    <style>
+      .style1 {
+        border: 1px solid black;
+        margin-left: 250pt;
+        margin-right: 250pt;
+        background-color: lightyellow;
+        padding: 20pt;
+        width: 30%;
+      }
+    </style>
   </head>
   <body>
-    <div id="id1" onclick="changeit()">hello world</div>
+    <div>
+      <label for="input1">Enter number 1:</label>
+      <input type="text" id="input1" />
+    </div>
+    <div>
+      <label for="input2">Enter number 2:</label>
+      <input type="text" id="input2" />
+    </div>
+    <div>
+      <label for="input3">Result:</label>
+      <input type="text" id="input3" />
+    </div>
+    <div>
+      <button type="button" onclick="addNumbers()">Add</button>
+    </div>
     <script>
-      function hello() {
-        alert("hello world");
-      }
-      function hello1(name) {
-        alert("hello " + name);
-        document.write("hello " + name);
-      }
-      function changeit() {
-        var element = document.getElementById("id1");
-        alert("value is "+element.innerHTML);
+      function addNumbers() {
+        var num1 = parseFloat(document.getElementById("input1").value);
+        var num2 = parseFloat(document.getElementById("input2").value);
+        var sum = num1 + num2;
+        document.getElementById("input3").value = sum;
       }
     </script>
-    <button type="button" onclick="hello()">Click Me</button>
-    <input type="button" onclick="hello1('ram kumar')" value="button1" />
   </body>
 </html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function display(){
+
+        }
+        var display=function(){
+            console.log('hello')
+        }
+        display=function(){ //override
+            console.log('welcome')
+        }
+        display()
+        //es6 use const
+        const show=function(){
+            console.log('greeting')
+        }
+        show= function(){ // error due to const word
+            console.log('greeting to javascript')
+        }
+        show();
+    </script>
+</body>
+</html>
