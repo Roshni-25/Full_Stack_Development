@@ -1,0 +1,79 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Interval</title>
+
+    <style>
+        .container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 50px;
+        }
+
+        .col {
+            border: 2px solid black;
+            width: 250px;
+            padding: 30px;
+            text-align: center;
+            font-size: 25px;
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <h1 align="center">Set Interval</h1>
+
+    <div class="container">
+
+        
+        <div class="col">
+            <h2>Time</h2>
+            <label id="time_id"></label>
+        </div>
+
+        
+        <div class="col">
+            <h2>Counter</h2>
+            <label id="counter_id">0</label>
+        </div>
+
+    </div>
+
+    <script>
+
+        let count = 0;
+
+        function myclock() {
+
+            document.getElementById("time_id").innerHTML =
+                new Date().toLocaleTimeString();
+
+        }
+
+        function mycounter() {
+
+            count++;
+
+            document.getElementById("counter_id").innerHTML = count;
+
+        }
+
+        
+        setInterval(myclock, 1000);
+
+        
+        setInterval(mycounter, 1000);
+
+        
+        myclock();
+
+    </script>
+
+</body>
+</html>
