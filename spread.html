@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        var ar1=[1,2,3,4,5,6]
+        var ar2=ar1 //ar1 n ar2 both refer same
+
+        console.log(ar1)
+        console.log(ar2)
+
+        ar2.push(999)
+        consol.log(ar1)
+
+        ar3=[...ar1]
+        document.write('ar3' ,ar3)
+        ar1.push(777)
+        document.write('<p>ar2', ar2)
+
+            document.write('<p> ar3', ar3)
+    </script>
+</body>
+</html>

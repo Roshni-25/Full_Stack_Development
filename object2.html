@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+        const book1 =[{
+        isbn: 88787878,
+        bname: "javascript for beginners",
+        cost: 1200,
+        displayBook() {
+          alert("book is " + JSON.stringify(book1[0]));
+        },
+      }];
+      document.write("<p>book isbn is " + book1[0].isbn + "</p>");
+      document.write(
+        "<br>book in json format <br> " + JSON.stringify(book1) + "<br>",
+      );
+      const book ={
+        isbn: 88787878,
+        bname: "javascript for beginners",
+        cost: 1200,
+        displayBook() {
+          alert("book is " + JSON.stringify(book));
+        },
+      };
+      const employees = [
+        {
+          id: 10001,
+          name: "suresh kumar",
+          dob: "10 Jan 2000",
+        },
+        {
+          id: 10002,
+          name: "suresh saxena",
+          dob: "10 Jan 2002",
+        },
+        {
+          id: 10003,
+          name: "suresh dixit",
+          dob: "10 Jan 2004",
+        },
+        {
+          id: 10004,
+          name: "suresh rastogi",
+          dob: "10 Jan 2002",
+        },
+        {
+          id: 10005,
+          name: "suresh yadav",
+          dob: "10 Jan 2004",
+        },
+        {
+          id: 10006,
+          name: "suresh srivastava",
+          dob: "10 Jan 2002",
+        },
+        {
+          id: 10007,
+          name: "suresh varshney",
+          dob: "10 Jan 2004",
+        },
+      ];
+
+      document.write("<p>book isbn is " + book.isbn + "</p>");
+      document.write(
+        "<br>book in json format <br> " + JSON.stringify(book) + "<br>",
+      );
+      book.displayBook();
+      document.write("all employees " + JSON.stringify(employees));
+      document.write("<table style='border:1px solid black'>");
+      for (const emp of employees) {
+        document.write("<tr>");
+        document.write("<td>" + emp.id + "</td>");
+        document.write("<td>" + emp.name + "</td>");
+        document.write("<td>" + emp.dob + "</td>");
+        document.write("</tr>");
+      }
+    </script>
+  </body>
+</html>
