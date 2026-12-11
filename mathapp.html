@@ -7,8 +7,10 @@
     <title>Math App</title>
 </head>
 <body>
+
     <script type="module">
-        import { pi, add, area } from './math.js';
+
+        import area, { pi, add } from './math.js';
 
         alert("Math pi is " + pi);
 
@@ -19,6 +21,8 @@
         var circle_area = area(radius);
 
         console.log("Circle with radius " + radius + " has an area " + circle_area);
+
     </script>
+
 </body>
 </html>
