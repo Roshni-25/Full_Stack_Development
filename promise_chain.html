@@ -8,8 +8,15 @@
 <body>
     <script>
         var promise1=new Promise ((resolve,reject)=>{
-            resolve(10)
-            reject("failure")
+             var number =1
+            //var number =" abc "
+            if(! isNaN(number)){
+                setTimeout(()=>{
+                resolve(number)},2000);
+            }
+            else{
+                reject("failure")
+            }
         })
 
         promise1.then(result=>{
