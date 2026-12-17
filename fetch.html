@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        //Promise way
+        fetch("")
+        .then((result)=>result.json())
+        .then(data=>console.log(data))
+        .then(data=>{
+            document.getElementById("id").innerHTML=JSON.stringify(data)
+        })
+        //async await
+
+        async function userData(){
+            var res = await fetch("")
+            var data = await res.json()
+            console.log(JSON.stringify(res))
+        }
+        userData();
+
+    </script>
+    <div id="id">
+
+    </div>
+</body>
+</html>
