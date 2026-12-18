@@ -122,16 +122,28 @@
 // export default App
 
 import './App.css'
-import Employee from './employee/Employee.jsx'
+import Employee from './employee/Employee'
 import User from './user/user'
 import Counter from './employee/Counter'
+
+import MyCounter from './person/MyCounter'
+import Person1, {Person} from './person/Person'
+import { Address1 } from './person/Address'
+import { CustomerForm } from './form/CustomerForm'
+
 function App(){
   return(
     <div>
-      <h1>Hello World</h1>
-      {/* <User></User> */}
-      {/* <Employee></Employee> */}
+      {/* <h1>Hello World</h1>
+      <User></User>
+      <Employee></Employee>
       <Counter></Counter>
+      <MyBook country="india" publication="ranjhans"></MyBook> */}
+      {/* <MyCounter></MyCounter> */}
+      {/* <Person></Person> */}
+      {/* <Person1></Person1> */}
+      <Address1 country="india"/>
+      <CustomerForm/>
     </div>
   )
 }

@@ -203,3 +203,6 @@ h2{
     border-right-color: var(--border);
   }
 }
+.container{
+  width:65%
+}
